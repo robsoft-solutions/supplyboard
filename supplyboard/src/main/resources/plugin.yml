@@ -1,0 +1,28 @@
+name: SupplyBoard
+version: '${version}'
+main: com.robsoft.orders.lite.OrdersLitePlugin
+api-version: '26.1'
+description: Player buy orders - post what you need, others deliver it for instant payment.
+authors: [RobSoft Solutions]
+website: https://github.com/robsoft-solutions/supplyboard
+softdepend: [Vault, VaultUnlocked]
+
+commands:
+  supplyboard:
+    description: Open the buy-order market.
+    usage: /orders [my|create|admin]
+    aliases: [orders, order, sb]
+
+permissions:
+  supplyboard.use:
+    description: Open the market and view orders.
+    default: true
+  supplyboard.create:
+    description: Create buy orders.
+    default: true
+  supplyboard.fill:
+    description: Deliver items to orders.
+    default: true
+  supplyboard.admin:
+    description: Reload, cancel any order, view a player's orders.
+    default: op

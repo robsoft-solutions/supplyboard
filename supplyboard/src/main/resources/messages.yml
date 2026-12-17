@@ -1,0 +1,152 @@
+# All texts use MiniMessage: https://docs.advntr.dev/minimessage/format.html
+prefix: "<dark_gray>[<gold>SupplyBoard</gold>]</dark_gray> "
+
+command:
+  usage: "<gray>Use <yellow>/orders</yellow>, <yellow>/orders my</yellow> or <yellow>/orders create</yellow>."
+  create-help: "<gray>Create an order: <yellow>/orders create</yellow> (menu) or <yellow>/orders create <item|hand> <amount> <price-per-item></yellow> <dark_gray>(e.g. /orders create diamond 64 8)"
+  admin-usage: "<gray>Admin: <yellow>/orders admin reload</yellow>, <yellow>cancel <id></yellow>, <yellow>view <player></yellow>"
+  not-ready: "<gray>SupplyBoard is still starting. Try again in a moment."
+  players-only: "<red>Only players can use this."
+  no-permission: "<red>You don't have permission to do that."
+  unknown-item: "<red>Unknown item: <white><input>"
+
+create:
+  success: "<green>Order created: <white><amount>x <item></white> at <white><price></white> each. <gray>Held from your balance: <white><total>"
+fill:
+  success: "<green>Delivered <white><amount>x <item></white> and earned <white><money></white>."
+cancel:
+  success: "<green>Order cancelled. The remaining money was refunded."
+collect:
+  success: "<green>Collected <white><item></white>."
+admin:
+  reloaded: "<green>SupplyBoard reloaded."
+  unknown-player: "<red>No player called <white><player></white> has played on this server."
+  debug-only: "<red>This test command only works with <white>debug: true</white> in config.yml."
+  expired-now: "<yellow>Expiring <white><count></white> order(s) now (test command)."
+
+notify:
+  delivered: "<green><white><supplier></white> delivered <white><amount>x <item></white> to your order. <gray>Collect it in <yellow>/orders my</yellow>."
+  collect-waiting: "<gold>You have <white><count></white> item type(s) waiting in your collection box. <yellow>/orders my"
+  away-deliveries: "<green>While you were away: <white><deliveries></white> deliveries, <white><items></white> items for your orders <gray>(<money> paid from your orders)</gray>."
+  away-expired: "<yellow>While you were away, <white><count></white> order(s) expired. <white><money></white> was refunded to you."
+
+result:
+  success: "<green>Done."
+  item-not-allowed: "<red>That item can't be ordered on this server."
+  amount-out-of-range: "<red>That amount is not allowed."
+  price-out-of-range: "<red>That price is not allowed."
+  too-many-orders: "<red>You already have the maximum of <white><max></white> active orders."
+  not-enough-money: "<red>You don't have enough money for this order."
+  economy-error: "<red>The economy plugin refused the transaction. Nothing was changed."
+  storage-error: "<red>Could not save the order. Your money was refunded."
+  order-not-found: "<red>That order no longer exists."
+  order-not-active: "<red>That order is no longer active."
+  own-order: "<red>You can't deliver to your own order."
+  not-owner: "<red>That's not your order."
+  no-matching-items: "<red>You don't have matching items. <gray>(Renamed, enchanted or damaged items don't count.)"
+  nothing-to-collect: "<gray>Nothing to collect."
+  inventory-full: "<red>Your inventory is full."
+
+status:
+  active: "Active"
+  completed: "Completed"
+  expired: "Expired"
+  cancelled: "Cancelled"
+
+menu:
+  common:
+    previous: "<yellow>◀ Previous page"
+    next: "<yellow>Next page ▶"
+    back: "<yellow>◀ Back"
+    loading: "<gray>Loading..."
+  market:
+    title: "<dark_gray>SupplyBoard"
+    order-name: "<gold><item>"
+    order-lore:
+      - "<gray>Buyer: <white><buyer>"
+      - "<gray>Wanted: <white><remaining></white> of <total>"
+      - "<gray>Pays: <green><price></green> each"
+      - "<gray>Time left: <white><time>"
+      - "<dark_gray><progress>"
+      - ""
+      - "<yellow>Click to deliver"
+    empty: "<gray>No orders yet. Be the first!"
+    sort: "<yellow>Sort: <white><sort>"
+    sort-newest: "Newest"
+    sort-price: "Highest price"
+    new-order: "<green>＋ New order"
+    new-order-lore:
+      - "<gray>Click to post what you need"
+    my-orders: "<yellow>My orders"
+  fill:
+    title: "<dark_gray>Deliver items"
+    gone: "<red>This order is no longer available."
+    info:
+      - "<gray>Wanted: <white><remaining>"
+      - "<gray>Pays: <green><price></green> each"
+      - "<gray>Buyer: <white><buyer>"
+      - "<gray>You have: <white><have>"
+    deliver-stack: "<green>Deliver <white><amount>"
+    deliver-all: "<green>Deliver all you can (<white><amount></white>)"
+    receive:
+      - "<gray>You'll receive: <green><money>"
+  my-orders:
+    title: "<dark_gray>My orders"
+    admin-title: "<dark_gray>Orders of <player>"
+    active-lore:
+      - "<gray>Status: <green><status>"
+      - "<gray>Delivered: <white><delivered>/<total>"
+      - "<gray>Price: <white><price></white> each"
+      - "<gray>Time left: <white><time>"
+      - "<dark_gray><progress>"
+      - "<dark_gray>Order #<id>"
+      - ""
+      - "<red>Click to cancel"
+    closed-lore:
+      - "<gray>Status: <white><status>"
+      - "<gray>Delivered: <white><delivered>/<total>"
+      - "<dark_gray><progress>"
+      - "<dark_gray>Order #<id>"
+    collect-name: "<gold>Collect <white><amount>x <item>"
+    collect-lore:
+      - "<yellow>Click to collect"
+    confirm-cancel: "<red>Cancel order for <item>? <gray>Refund: <green><money>"
+  confirm:
+    title: "<dark_gray>Are you sure?"
+    # Don't name keys yes/no: YAML reads them as true/false.
+    accept: "<green>Yes"
+    decline: "<red>No"
+  pick:
+    title: "<dark_gray>New order: pick an item"
+    item: "<gold><item>"
+    item-lore:
+      - "<yellow>Click to order this"
+    none: "<red>No items can be ordered on this server."
+    hand: "<green>Item in your hand"
+    hand-lore:
+      - "<gray>Order <white><item>"
+    hand-none:
+      - "<gray>Hold an item that can be ordered"
+  create:
+    title: "<dark_gray>New order: amount and price"
+    summary: "<gold><item>"
+    summary-lore:
+      - "<gray>Amount: <white><amount>"
+      - "<gray>Price: <white><price></white> each"
+      - "<gray>Total: <green><total>"
+    minus: "<red>- <step>"
+    plus: "<green>+ <step>"
+    step-lore:
+      - "<dark_gray>Shift-click: 10x"
+    amount: "<white>Amount: <yellow><amount>"
+    amount-lore:
+      - "<gray>Allowed: <min> to <max>"
+    price: "<white>Price each: <yellow><price>"
+    price-lore:
+      - "<gray>Use the buttons left and right"
+    confirm: "<green>Create order"
+    confirm-lore:
+      - "<gray><white><amount>x <item></white> at <white><price></white> each"
+      - "<gray>Held from your balance now: <green><total>"
+      - "<dark_gray>Unused money comes back if you cancel or it expires."
+    close: "<red>Cancel"

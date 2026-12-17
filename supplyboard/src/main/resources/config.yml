@@ -1,0 +1,103 @@
+# SupplyBoard configuration - by RobSoft Solutions
+# After editing, run /orders admin reload
+
+orders:
+  # Days until an order expires. Remaining money is refunded; delivered items stay collectable.
+  expiry-days: 7
+  # Max active orders per player. Give players supplyboard.limit.<number> to change it per rank.
+  default-max-active: 5
+  # Can players deliver to their own orders?
+  allow-fill-own-orders: false
+
+limits:
+  min-amount: 1
+  max-amount: 2304          # 36 stacks
+  min-price-per-item: 0.01
+  max-price-per-item: 1000000
+
+# Items players may order. Only plain items are traded (no custom names, lore, enchantments or damage).
+allowed-items:
+  # Blocks
+  - cobblestone
+  - stone
+  - deepslate
+  - cobbled_deepslate
+  - dirt
+  - sand
+  - gravel
+  - glass
+  - oak_log
+  - spruce_log
+  - birch_log
+  - jungle_log
+  - acacia_log
+  - dark_oak_log
+  - mangrove_log
+  - cherry_log
+  - oak_planks
+  - bricks
+  - terracotta
+  - obsidian
+  - netherrack
+  - end_stone
+  - quartz_block
+  # Ores and minerals
+  - coal
+  - raw_iron
+  - iron_ingot
+  - raw_gold
+  - gold_ingot
+  - raw_copper
+  - copper_ingot
+  - diamond
+  - emerald
+  - lapis_lazuli
+  - redstone
+  - quartz
+  - amethyst_shard
+  - netherite_scrap
+  - netherite_ingot
+  # Farming
+  - wheat
+  - carrot
+  - potato
+  - beetroot
+  - sugar_cane
+  - pumpkin
+  - melon_slice
+  - cactus
+  - bamboo
+  - kelp
+  - cocoa_beans
+  - nether_wart
+  - egg
+  - bread
+  - cooked_beef
+  - cooked_porkchop
+  - golden_carrot
+  # Mob drops
+  - rotten_flesh
+  - bone
+  - string
+  - spider_eye
+  - gunpowder
+  - ender_pearl
+  - blaze_rod
+  - slime_ball
+  - leather
+  - feather
+  - ink_sac
+  - ghast_tear
+  - phantom_membrane
+  - shulker_shell
+  # Misc
+  - experience_bottle
+  - paper
+  - book
+  - honey_bottle
+  - honeycomb
+  - glowstone_dust
+  - prismarine_shard
+
+# Test-only admin commands (/orders admin expire-now). Leave false on a live server.
+debug: false
