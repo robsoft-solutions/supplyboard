@@ -95,7 +95,7 @@ Requires JDK 25. Run `./gradlew build` (Windows: `gradlew build`). The plugin ja
 
 ## Support
 - **Bugs and ideas:** [GitHub Issues](https://github.com/robsoft-solutions/supplyboard/issues)
-- **Questions:** RobSoft Discord (link), #support
+- **Questions:** [RobSoft Discord](https://discord.gg/sedAqVcEEJ), #supplyboard-support
 We usually answer within 2 days.
 
 ## License
