@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 (beta)
+- Now also runs on Minecraft **1.21.11** (Paper), besides 26.1 and newer. One jar for all supported versions.
+- Tested on Paper 1.21.11, 26.1.2 and 26.3 (with EssentialsX and EzEconomy).
+- No gameplay changes; your data and config carry over.
+
 ## 0.2.0 (beta), first public release
 - Market menu with paging and sorting; deliver one stack or everything; instant payment.
 - Post orders from a menu (item picker, amount/price buttons) or by command.

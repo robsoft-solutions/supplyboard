@@ -2,7 +2,7 @@
 
 dependencies {
     // The same server API at test time (only enums/types are used; no server is started).
-    "testImplementation"("io.papermc.paper:paper-api:26.2.build.+")
+    "testImplementation"(rootProject.extra["paperApi"] as String)
     "testImplementation"(platform("org.junit:junit-bom:5.11.4"))
     "testImplementation"("org.junit.jupiter:junit-jupiter")
     "testRuntimeOnly"("org.junit.platform:junit-platform-launcher")

@@ -2,7 +2,7 @@
 
 **A player buy-order market for Paper servers.** Players post what they need ("I'll pay 8 each for 64 diamonds"), others deliver it from a simple menu and get paid instantly. The buyer's money is held safely from the moment the order is placed.
 
-Free and open source (GPL-3.0) · Paper 26.1+ · Java 25 · Made by RobSoft Solutions
+Free and open source (GPL-3.0) · Paper 1.21.11 and 26.1+ · Java 21+ · Made by RobSoft Solutions
 
 > SupplyBoard is in **beta** (0.x). It is fully usable; we're still polishing based on feedback. Found a problem? See [Support](#support).
 
@@ -19,11 +19,13 @@ Free and open source (GPL-3.0) · Paper 26.1+ · Java 25 · Made by RobSoft Solu
 - **Safe by design**: only plain items are traded (no renamed, enchanted or damaged items), a full transaction log, and money is never paid out before the change is saved.
 - **Every text is editable** in `messages.yml` (MiniMessage colours).
 
+**Download:** [Hangar](https://hangar.papermc.io/robsoft-org/SupplyBoard) · [SpigotMC](https://www.spigotmc.org/resources/supplyboard.141535/)
+
 ## Requirements
 | | |
 |---|---|
-| Server | Paper 26.1 or newer |
-| Java | 25 |
+| Server | Paper 1.21.11, or 26.1 and newer (tested on 1.21.11, 26.1.2 and 26.3) |
+| Java | 21 or newer (whatever your server version needs: 21 for 1.21.11, 25 for 26.x) |
 | Required | **Vault** or **VaultUnlocked**, plus **an economy plugin** (e.g. EssentialsX, EzEconomy) |
 
 ## Install
@@ -91,7 +93,7 @@ Prices are rounded to whole cents.
 **Which data does SupplyBoard store?** Orders, the collection box and a transaction log, with player IDs and names, in `plugins/SupplyBoard/orders.db` on your server. Nothing is sent anywhere.
 
 ## Building from source
-Requires JDK 25. Run `./gradlew build` (Windows: `gradlew build`). The plugin jar is in `supplyboard/build/libs/`. `build` also runs the unit tests in `core`.
+Requires JDK 25 (the jar itself targets Java 21). Run `./gradlew build` (Windows: `gradlew build`). The plugin jar is in `supplyboard/build/libs/`. `build` also runs the unit tests in `core`.
 
 ## Support
 - **Bugs and ideas:** [GitHub Issues](https://github.com/robsoft-solutions/supplyboard/issues)
